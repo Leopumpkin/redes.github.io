@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fundamentos de redes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Redes</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Pagina principal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Pagina 2</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Pagina 3</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Pagina 4</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center py-4 mb-5 border-bottom shadow-subtle">
+    <div class="container">
+      <p class="h6 text-uppercase mb-1">Fundamentos de redes</p>
+      <p class="mb-0">Componentes del Modelo Cliente-Servidor</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <p>
+      Para explicar cliente, servidor, navegador y base de datos en una página web de fundamentos de redes, conviene presentar cada componente según su rol en la red, los protocolos que usa y un ejemplo concreto.
+    </p>
+    <hr class="mb-4">
+
+    <!-- 1. Bloque de tarjetas movido ARRIBA de la imagen y con separación (g-4) -->
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 my-4">
+      
+      <div class="col">
+        <div class="card h-100 p-3 shadow-sm">
+          <!-- Sin 'card-img-top' para que no se estire al 100%, centrada y pequeña -->
+          <img src="/img/monitor.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="cliente">
+          <div class="card-body">
+            <h5 class="card-title text-center">Cliente</h5>
+            <p class="card-text">Es el dispositivo o programa desde donde se origina la solicitud de un recurso o servicio en la red (una laptop, un smartphone o una aplicación de escritorio). Envía peticiones y espera respuestas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 p-3 shadow-sm">
+          <img src="/img/web.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="navegador">
+          <div class="card-body">
+            <h5 class="card-title text-center">Navegador</h5>
+            <p class="card-text">Es el programa cliente especializado en la web. Resuelve nombres de dominio mediante DNS, abre conexiones por HTTP/HTTPS, descarga recursos (HTML, CSS, JavaScript, imágenes) y los renderiza en pantalla.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 p-3 shadow-sm">
+          <img src="/img/servidor.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="servidor">
+          <div class="card-body">
+            <h5 class="card-title text-center">Servidor</h5>
+            <p class="card-text">Es un equipo o software configurado para escuchar peticiones de red de forma continua, aplicar reglas o lógica de negocio, consultar otros servicios si hace falta y devolver una respuesta (por ejemplo, un código 200 OK con una página o datos en JSON).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 p-3 shadow-sm">
+          <img src="/img/datos.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="base de datos">
+          <div class="card-body">
+            <h5 class="card-title text-center">Base de datos</h5>
+            <p class="card-text">Es el sistema organizado donde se almacenan, consultan y actualizan los datos persistentes de una aplicación (usuarios, publicaciones, catálogos, registros de red). En una arquitectura web típica, el servidor se comunica con la base de datos para leer o escribir información sin exponerla directamente al navegador.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  
+    <figure class="text-center my-5">
+      <img src="img/cliente.jpg" class="img-fluid rounded shadow-sm" alt="Representación visual del modelo cliente-servidor" width="600">
+      <figcaption class="form-text mt-2">Representación visual del modelo cliente-servidor</figcaption>
+    </figure>
+  </main>
+
+  <footer class="mt-auto py-3 text-center bg-body-tertiary">
+    adios
+  </footer>
+</body>
+
+</html>
