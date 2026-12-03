@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solicitud del navegador al servidor</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../CSS/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">Redes</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Page/MenuInicio.html">
+                            Pagina principal
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Page/AccesoPaginaWeb.html">
+                            Acceso a Pagina Web
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Pagina 3
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/Page/SolicitudNavegador.html">
+                            Solicitud del navegador al servidor
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- ENCABEZADO -->
+
+        <header>
+
+            <div class="text-center mb-5">
+
+                <p class="text-info mb-2">
+                    FUNDAMENTOS DE INTERNET
+                </p>
+
+                <h1 class="titulo">
+                    ¿Cómo solicita información el navegador al servidor?
+                </h1>
+
+                <p class="lead">
+                    Cuando escribimos una dirección web, el navegador pide
+                    los archivos al servidor y después muestra la página
+                    en nuestra pantalla.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <br>
+
+
+        <!-- EXPLICACIÓN DEL PROCESO -->
+
+        <section class="row g-4 align-items-stretch">
+
+            <article class="col-md-3">
+
+                <div class="paso">
+
+                    <span class="numero">1</span>
+
+                    <h2 class="h4">
+                        El usuario escribe una URL
+                    </h2>
+
+                    <p>
+                        Por ejemplo:
+                        <strong>https://www.ejemplo.com</strong>.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <div class="col-md-1 d-flex justify-content-center align-items-center">
+
+                <span class="flecha">→</span>
+
+            </div>
+
+
+            <article class="col-md-3">
+
+                <div class="paso">
+
+                    <span class="numero">2</span>
+
+                    <h2 class="h4">
+                        Se envía una petición HTTP
+                    </h2>
+
+                    <p>
+                        El navegador solicita al servidor los archivos
+                        necesarios para mostrar la página.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <div class="col-md-1 d-flex justify-content-center align-items-center">
+
+                <span class="flecha">→</span>
+
+            </div>
+
+
+            <article class="col-md-3">
+
+                <div class="paso">
+
+                    <span class="numero">3</span>
+
+                    <h2 class="h4">
+                        El servidor responde
+                    </h2>
+
+                    <p>
+                        Devuelve HTML, CSS, JavaScript, imágenes
+                        u otros datos solicitados.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- PROCESO COMPLETO -->
+
+        <section class="paso mt-4">
+
+            <h2 class="h3 text-info">
+                El proceso completo
+            </h2>
+
+            <ol>
+
+                <li>
+                    El navegador interpreta la dirección URL.
+                </li>
+
+                <li>
+                    Busca la dirección IP del servidor mediante DNS.
+                </li>
+
+                <li>
+                    Establece una conexión con el servidor.
+                </li>
+
+                <li>
+                    Envía una petición HTTP o HTTPS, normalmente con el método
+                    <strong>GET</strong>.
+                </li>
+
+                <li>
+                    El servidor procesa la solicitud y devuelve una respuesta.
+                </li>
+
+                <li>
+                    El navegador interpreta los archivos y construye la página web.
+                </li>
+
+            </ol>
+
+
+            <!-- SIMULADOR INTERACTIVO -->
+
+            <div class="simulador" id="simulador">
+
+
+                <!-- ENCABEZADO DEL SIMULADOR -->
+
+                <div class="simulador-cabecera">
+
+                    <div>
+
+                        <span class="simulador-etiqueta">
+                            INTERACCIÓN
+                        </span>
+
+                        <h3>
+                            Simulador de comunicación
+                        </h3>
+
+                        <p>
+                            Observa cómo viaja una solicitud entre el
+                            cliente y el servidor.
+                        </p>
+
+                    </div>
+
+
+                    <span class="estado-simulador" id="estadoSimulacion">
+                        En espera
+                    </span>
+
+                </div>
+
+
+                <!-- NAVEGADOR Y SERVIDOR -->
+
+                <div class="red-simulacion">
+
+
+                    <!-- CLIENTE -->
+
+                    <div class="nodo" id="nodoNavegador">
+
+                        <span class="nodo-icono">💻</span>
+
+                        <strong>
+                            Navegador
+                        </strong>
+
+                        <small>
+                            Cliente
+                        </small>
+
+                        <span class="nodo-estado" id="estadoNavegador">
+                            En espera
+                        </span>
+
+                    </div>
+
+
+                    <!-- CONEXIÓN -->
+
+                    <div class="conexion">
+
+                        <div class="linea-conexion">
+
+                            <span class="paquete" id="paquete"></span>
+
+                        </div>
+
+                        <span class="texto-conexion" id="textoConexion">
+                            Conexión inactiva
+                        </span>
+
+                    </div>
+
+
+                    <!-- SERVIDOR -->
+
+                    <div class="nodo" id="nodoServidor">
+
+                        <span class="nodo-icono">🖥️</span>
+
+                        <strong>
+                            Servidor web
+                        </strong>
+
+                        <small>
+                            Servidor
+                        </small>
+
+                        <span class="nodo-estado" id="estadoServidor">
+                            En espera
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- BARRA DE PROGRESO -->
+
+                <div class="progreso-simulacion">
+
+                    <div class="progreso-texto">
+
+                        <span>
+                            Progreso de la comunicación
+                        </span>
+
+                        <strong id="porcentaje">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="barra-fondo">
+
+                        <div class="barra-progreso" id="barraProgreso"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REGISTRO DE INFORMACIÓN -->
+
+                <div class="informacion-simulacion">
+
+                    <span class="simulador-etiqueta">
+                        REGISTRO DEL PROCESO
+                    </span>
+
+                    <p id="resultado" aria-live="polite">
+                        Presiona iniciar para comenzar la comunicación
+                        entre el navegador y el servidor.
+                    </p>
+
+                </div>
+
+
+                <!-- BOTONES -->
+
+                <div class="botones-simulador">
+
+                    <button id="btnSolicitud" class="btn-iniciar">
+                        ▶ Iniciar simulación
+                    </button>
+
+                    <button id="btnReiniciar" class="btn-reiniciar">
+                        ↻ Reiniciar
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT DEL SIMULADOR -->
+
+    <script>
+
+        // ELEMENTOS DEL SIMULADOR
+
+        const boton = document.getElementById("btnSolicitud");
+        const reiniciar = document.getElementById("btnReiniciar");
+
+        const resultado = document.getElementById("resultado");
+        const porcentaje = document.getElementById("porcentaje");
+        const barraProgreso = document.getElementById("barraProgreso");
+
+        const estadoSimulacion = document.getElementById("estadoSimulacion");
+
+        const navegador = document.getElementById("nodoNavegador");
+        const servidor = document.getElementById("nodoServidor");
+
+        const estadoNavegador = document.getElementById("estadoNavegador");
+        const estadoServidor = document.getElementById("estadoServidor");
+
+        const paquete = document.getElementById("paquete");
+        const textoConexion = document.getElementById("textoConexion");
+
+        let simulando = false;
+
+
+        // PASOS DE LA SIMULACIÓN
+
+        const pasosSimulacion = [
+
+            {
+                mensaje: "1. El navegador interpreta la URL y prepara la solicitud que desea realizar.",
+                progreso: 10,
+                navegador: "Interpretando URL",
+                servidor: "En espera",
+                conexion: "Preparando solicitud",
+                activo: "navegador",
+                animacion: ""
+            },
+
+            {
+                mensaje: "2. Se realiza una consulta DNS para localizar la dirección IP del servidor.",
+                progreso: 25,
+                navegador: "Consultando DNS",
+                servidor: "En espera",
+                conexion: "Localizando servidor",
+                activo: "navegador",
+                animacion: ""
+            },
+
+            {
+                mensaje: "3. El navegador establece una conexión y envía una petición HTTP GET al servidor.",
+                progreso: 45,
+                navegador: "Enviando solicitud",
+                servidor: "Recibiendo datos",
+                conexion: "Enviando petición HTTP →",
+                activo: "servidor",
+                animacion: "enviando"
+            },
+
+            {
+                mensaje: "4. El servidor recibe la petición, procesa la información y localiza los archivos solicitados.",
+                progreso: 65,
+                navegador: "Solicitud enviada",
+                servidor: "Procesando solicitud",
+                conexion: "Procesando información",
+                activo: "servidor",
+                animacion: ""
+            },
+
+            {
+                mensaje: "5. El servidor prepara la respuesta HTTP 200 OK y envía los recursos solicitados al navegador.",
+                progreso: 85,
+                navegador: "Esperando respuesta",
+                servidor: "Enviando respuesta",
+                conexion: "← Enviando respuesta",
+                activo: "navegador",
+                animacion: "respondiendo"
+            },
+
+            {
+                mensaje: "6. ¡Comunicación completada! El navegador recibe los archivos e interpreta el contenido para mostrar la página web.",
+                progreso: 100,
+                navegador: "Información recibida",
+                servidor: "Respuesta enviada",
+                conexion: "Comunicación exitosa",
+                activo: "navegador",
+                animacion: ""
+            }
+
+        ];
+
+
+        // ESPERA ENTRE CADA PASO
+
+        function esperar(tiempo) {
+
+            return new Promise(resolve => setTimeout(resolve, tiempo));
+
+        }
+
+
+        // ACTUALIZAR LA INTERFAZ
+
+        function actualizarPaso(paso) {
+
+            resultado.textContent = paso.mensaje;
+
+            porcentaje.textContent = paso.progreso + "%";
+
+            barraProgreso.style.width = paso.progreso + "%";
+
+            estadoNavegador.textContent = paso.navegador;
+            estadoServidor.textContent = paso.servidor;
+
+            textoConexion.textContent = paso.conexion;
+
+            navegador.classList.remove("activo", "completado");
+            servidor.classList.remove("activo", "completado");
+
+            paquete.classList.remove("enviando", "respondiendo");
+
+
+            if (paso.activo === "navegador") {
+
+                navegador.classList.add("activo");
+
+            }
+
+
+            if (paso.activo === "servidor") {
+
+                servidor.classList.add("activo");
+
+            }
+
+
+            if (paso.progreso >= 45) {
+
+                navegador.classList.add("completado");
+
+            }
+
+
+            if (paso.progreso === 100) {
+
+                servidor.classList.add("completado");
+
+                navegador.classList.remove("activo");
+
+                navegador.classList.add("completado");
+
+            }
+
+
+            if (paso.animacion) {
+
+                paquete.classList.add(paso.animacion);
+
+            }
+
+        }
+
+
+        // INICIAR SIMULACIÓN
+
+        async function iniciarSimulacion() {
+
+            if (simulando) return;
+
+            simulando = true;
+
+            boton.disabled = true;
+            reiniciar.disabled = true;
+
+            boton.textContent = "Simulación en curso...";
+
+            estadoSimulacion.textContent = "En proceso";
+
+            estadoSimulacion.className =
+                "estado-simulador en-proceso";
+
+
+            for (const paso of pasosSimulacion) {
+
+                actualizarPaso(paso);
+
+                await esperar(1800);
+
+            }
+
+
+            // FINALIZAR
+
+            estadoSimulacion.textContent = "Completado";
+
+            estadoSimulacion.className =
+                "estado-simulador finalizado";
+
+            boton.textContent = "✓ Simulación completada";
+
+            boton.disabled = true;
+            reiniciar.disabled = false;
+
+            simulando = false;
+
+        }
+
+
+        // REINICIAR SIMULACIÓN
+
+        function reiniciarSimulacion() {
+
+            if (simulando) return;
+
+            porcentaje.textContent = "0%";
+
+            barraProgreso.style.width = "0%";
+
+
+            resultado.textContent =
+                "Presiona iniciar para comenzar la comunicación entre el navegador y el servidor.";
+
+
+            estadoSimulacion.textContent = "En espera";
+
+            estadoSimulacion.className = "estado-simulador";
+
+
+            estadoNavegador.textContent = "En espera";
+
+            estadoServidor.textContent = "En espera";
+
+
+            textoConexion.textContent = "Conexión inactiva";
+
+
+            navegador.classList.remove("activo", "completado");
+
+            servidor.classList.remove("activo", "completado");
+
+
+            paquete.classList.remove("enviando", "respondiendo");
+
+
+            boton.disabled = false;
+
+            boton.textContent = "▶ Iniciar simulación";
+
+        }
+
+
+        // EVENTOS DE LOS BOTONES
+
+        boton.addEventListener("click", iniciarSimulacion);
+
+        reiniciar.addEventListener("click", reiniciarSimulacion);
+
+    </script>
+
+
+    <!-- BOOTSTRAP -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

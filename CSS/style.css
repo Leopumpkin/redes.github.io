@@ -1,8 +1,319 @@
-header {
+/* CONTENEDOR DEL CARRUSEL */
+#carouselExampleCaptions {
+    width: 100%;
+}
 
-    background-color: #242b78;
+/* ALTURA DE LAS DIAPOSITIVAS */
+#carouselExampleCaptions .carousel-item {
+    height: 70vh;
+    min-height: 400px;
+    position: relative;
+}
+
+/* IMÁGENES */
+#carouselExampleCaptions .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* OSCURECER IMAGEN */
+#carouselExampleCaptions .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.80),
+        rgba(0, 0, 0, 0.35),
+        transparent
+    );
+}
+
+/* TEXTO SUPERPUESTO */
+#carouselExampleCaptions .carousel-caption {
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    left: 10%;
+    right: auto;
+    transform: translateY(-50%);
+    width: 35%;
+    text-align: left;
+    z-index: 2;
+    font-family: "Impact";
+
+}
+
+/* TÍTULOS */
+#carouselExampleCaptions .carousel-caption h5 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* PÁRRAFOS */
+#carouselExampleCaptions .carousel-caption p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* INDICADORES Y FLECHAS */
+#carouselExampleCaptions .carousel-indicators,
+#carouselExampleCaptions .carousel-control-prev,
+#carouselExampleCaptions .carousel-control-next {
+    z-index: 3;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+@media (max-width: 768px) {
+    #carouselExampleCaptions .carousel-item {
+        height: 50vh;
+        min-height: 300px;
+    }
+
+    #carouselExampleCaptions .carousel-caption {
+        left: 10%;
+        width: 75%;
+    }
+
+    #carouselExampleCaptions .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+
+    #carouselExampleCaptions .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+
+/* CSS para el sitio, no cambiar la estructura, lo de arriba es para el carrusel del inicio */
+ 
+.navbar {
+    background-color: #152133 !important;
+
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: white !important;
+}
+
+.navbar .nav-link:hover {
+    color: #8FC9E8 !important;
+}
+
+header, nav{
+
+    background-color: #0d102e;
     padding: 20px;
     color:white;
     font-family: "Impact";
     
+}
+
+.sectionP1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+article {
+    flex: 2;
+}
+
+aside {
+    flex: 1;
+}
+
+aside img {
+    width: 50%;
+    height: auto;
+}
+
+
+/* CSS para la pagina "AccesoPaginaWeb.html" */
+
+
+/* ===== DISEÑO DEL PROCESO ===== */
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: 45px auto;
+}
+
+/* Introducción */
+
+.introduccion {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.introduccion h2 {
+    color: #087f8c;
+    margin-bottom: 15px;
+}
+
+.introduccion p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Tarjetas del proceso */
+
+.proceso {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.tarjeta {
+    grid-column: span 2;
+    background-color: #ffffff;
+    color: #263238;
+    padding: 30px 25px;
+    min-height: 250px;
+    border-radius: 14px;
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+
+    border-top: 4px solid #087f8c;
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+/* Centrar las últimas dos tarjetas */
+
+.tarjeta:nth-of-type(4) {
+    grid-column: 2 / span 2;
+}
+
+.tarjeta:nth-of-type(5) {
+    grid-column: 4 / span 2;
+}
+
+/* Efecto al pasar el cursor */
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* Iconos */
+
+.icono {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+/* Títulos */
+
+.tarjeta h3 {
+    color: #087f8c;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* Descripciones */
+
+.tarjeta p {
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 0;
+}
+
+/* Resumen */
+
+.pasos {
+    margin-top: 45px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.pasos h2 {
+    text-align: center;
+    color: #087f8c;
+    margin-bottom: 25px;
+}
+
+.pasos ol {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    font-size: 17px;
+    color: #444;
+}
+
+.nota {
+    margin-top: 25px;
+    background-color: #e0f2f1;
+    padding: 20px;
+    border-left: 5px solid #087f8c;
+    border-radius: 8px;
+    line-height: 1.7;
+}
+
+/* Adaptación a pantallas pequeñas */
+
+@media (max-width: 800px) {
+
+    .proceso {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tarjeta:nth-of-type(4),
+    .tarjeta:nth-of-type(5) {
+        grid-column: span 1;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .proceso {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta,
+    .tarjeta:nth-of-type(4),
+    .tarjeta:nth-of-type(5) {
+        grid-column: 1;
+    }
+
+}
+
+/* ===== TIPOGRAFÍA DE ACCESO A PÁGINA WEB ===== */
+
+/* Títulos principales */
+header h1,
+.introduccion h2,
+.tarjeta h3,
+.pasos h2 {
+    font-family: "Impact", sans-serif;
+    font-weight: normal;
+}
+
+/* Texto de las tarjetas y secciones */
+.introduccion p,
+.tarjeta p,
+.pasos ol,
+.nota {
+    font-family: Arial, sans-serif;
+}
+
+/* Encabezado de la página */
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 0.5px;
 }
