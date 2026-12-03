@@ -1,62 +1,199 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fundamentos de redes</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-    crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="css/style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fundamentos de Redes</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="../CSS/style.css">
+
 </head>
 
-<body id="page-top" class="d-flex flex-column min-vh-100">
-  <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">Fundamentos de redes</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link active" href="...html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="...html">Cliente-Servidor</a></li>
-          <li class="nav-item"><a class="nav-link" href="...html">Respuesta del servidor</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<body>
 
-  <main class="container my-5 flex-grow-1">
-    <section id="inicio" class="row align-items-center g-4">
-      <div class="col-lg-6">
-        <h1 class="fw-bold mb-3">Bienvenidos</h1>
-        <p class="lead mb-4">
-        Aqui veremos todo lo escencial que debemos de saber amantes de redes sobre <strong>Cliente-servidor</strong>. Comunicación en red dividiendo los roles, procesos, funciones y mas...
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="/Page/inicio.html">
+                Inicio
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page"
+                            href="/Page/MenuInicio.html">
+                            Página principal
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="/Page/AccesoPaginaWeb.html">
+                            Acceso a Página Web
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="/Page/comp.html">
+                            Componentes
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="/Page/SolicitudNavegador.html">
+                            Solicitud del navegador al servidor
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ENCABEZADO -->
+
+    <header class="text-center">
+
+        <p class="text-info mb-2">
+            BIENVENIDO A FUNDAMENTOS DE REDES
         </p>
-        <a class="btn btn-primary" href="...html">comienza aquí</a>
-      </div>
 
-      <div class="col-lg-6 text-center">
-        <figure class="mb-0">
+        <h1 class="titulo">
+            Arquitectura Cliente-Servidor
+        </h1>
 
-          <img src="img/red.jpg" alt="servidor red"
-            class="img-fluid rounded">
-         
-        </figure>
-      </div>
-    </section>
-  </main>
+        <p class="lead">
+            Descubre cómo se comunican los dispositivos y cómo funciona
+            el intercambio de información a través de Internet.
+        </p>
 
-  <footer class="bg-light border-top py-4 mt-auto">
-    <div class="container text-center small text-muted">
-      Fundamentos de redes — Arquitectura Cliente-Servidor
-    </div>
-  </footer>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="container my-5">
+
+
+        <!-- PRESENTACIÓN -->
+
+        <section class="sectionP1">
+
+            <article>
+
+                <h2>
+                    Bienvenidos
+                </h2>
+
+                <p>
+                    En este sitio web conocerás los fundamentos de la
+                    arquitectura cliente-servidor, un modelo esencial
+                    para el funcionamiento de las redes informáticas
+                    y numerosos servicios digitales.
+                </p>
+
+                <p>
+                    Aprenderás cómo interactúan los dispositivos,
+                    qué funciones desempeña cada componente y cómo
+                    se realizan las solicitudes y respuestas que
+                    permiten acceder a una página web.
+                </p>
+
+                <p>
+                    Explora los diferentes apartados para comprender
+                    cómo funciona este modelo de comunicación y cuál
+                    es su importancia dentro de Internet.
+                </p>
+
+                <a href="/Page/AccesoPaginaWeb.html"
+                    class="btn btn-info text-dark fw-bold mt-3">
+                    Comienza aquí →
+                </a>
+
+            </article>
+
+
+            <aside>
+
+                <img src="../IMG/red.jpg"
+                    alt="Representación de una red informática">
+
+            </aside>
+
+        </section>
+
+
+        <br>
+        <br>
+
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="text-center p-4">
+
+            <h2>
+                ¿Qué aprenderás?
+            </h2>
+
+            <p>
+                A lo largo de este sitio explorarás los elementos
+                principales de la arquitectura cliente-servidor,
+                desde sus componentes hasta el proceso de comunicación
+                entre un navegador y un servidor web.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="text-center py-4">
+
+        <p>
+            Fundamentos de Redes | Arquitectura Cliente-Servidor
+        </p>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>

@@ -1,114 +1,328 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fundamentos de redes</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-    crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="css/style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Componentes del modelo cliente-servidor</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="../CSS/style.css">
+
 </head>
 
-<body class="d-flex flex-column min-vh-100">
-  <nav class="navbar navbar-expand-lg bg-body-tertiary">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">Redes</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Pagina principal</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Pagina 2</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Pagina 3</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Pagina 4</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<body>
 
-  <header class="text-center py-4 mb-5 border-bottom shadow-subtle">
-    <div class="container">
-      <p class="h6 text-uppercase mb-1">Fundamentos de redes</p>
-      <p class="mb-0">Componentes del Modelo Cliente-Servidor</p>
-    </div>
-  </header>
+    <!-- NAVBAR -->
 
-  <main class="container">
-    <p>
-      Para explicar cliente, servidor, navegador y base de datos en una página web de fundamentos de redes, conviene presentar cada componente según su rol en la red, los protocolos que usa y un ejemplo concreto.
-    </p>
-    <hr class="mb-4">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
 
-    <!-- 1. Bloque de tarjetas movido ARRIBA de la imagen y con separación (g-4) -->
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 my-4">
-      
-      <div class="col">
-        <div class="card h-100 p-3 shadow-sm">
-          <!-- Sin 'card-img-top' para que no se estire al 100%, centrada y pequeña -->
-          <img src="/img/monitor.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="cliente">
-          <div class="card-body">
-            <h5 class="card-title text-center">Cliente</h5>
-            <p class="card-text">Es el dispositivo o programa desde donde se origina la solicitud de un recurso o servicio en la red (una laptop, un smartphone o una aplicación de escritorio). Envía peticiones y espera respuestas.</p>
-          </div>
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="/Page/inicio.html">
+                Inicio
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page"
+                            href="/Page/MenuInicio.html">
+                            Página principal
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="/Page/AccesoPaginaWeb.html">
+                            Acceso a Página Web
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="/Page/comp.html">
+                            Componentes
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="/Page/SolicitudNavegador.html">
+                            Solicitud del navegador al servidor
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
         </div>
-      </div>
 
-      <div class="col">
-        <div class="card h-100 p-3 shadow-sm">
-          <img src="/img/web.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="navegador">
-          <div class="card-body">
-            <h5 class="card-title text-center">Navegador</h5>
-            <p class="card-text">Es el programa cliente especializado en la web. Resuelve nombres de dominio mediante DNS, abre conexiones por HTTP/HTTPS, descarga recursos (HTML, CSS, JavaScript, imágenes) y los renderiza en pantalla.</p>
-          </div>
+    </nav>
+
+
+    <!-- ENCABEZADO -->
+
+    <header class="text-center py-5">
+
+        <div class="container">
+
+            <p class="text-info mb-2">
+                FUNDAMENTOS DE REDES
+            </p>
+
+            <h1 class="titulo">
+                Componentes del modelo cliente-servidor
+            </h1>
+
+            <p class="lead">
+                Conoce los elementos principales que permiten la comunicación
+                y el intercambio de información dentro de una red.
+            </p>
+
         </div>
-      </div>
 
-      <div class="col">
-        <div class="card h-100 p-3 shadow-sm">
-          <img src="/img/servidor.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="servidor">
-          <div class="card-body">
-            <h5 class="card-title text-center">Servidor</h5>
-            <p class="card-text">Es un equipo o software configurado para escuchar peticiones de red de forma continua, aplicar reglas o lógica de negocio, consultar otros servicios si hace falta y devolver una respuesta (por ejemplo, un código 200 OK con una página o datos en JSON).</p>
-          </div>
-        </div>
-      </div>
+    </header>
 
-      <div class="col">
-        <div class="card h-100 p-3 shadow-sm">
-          <img src="/img/datos.png" class="mx-auto mt-2" style="width: 60px; height: auto;" alt="base de datos">
-          <div class="card-body">
-            <h5 class="card-title text-center">Base de datos</h5>
-            <p class="card-text">Es el sistema organizado donde se almacenan, consultan y actualizan los datos persistentes de una aplicación (usuarios, publicaciones, catálogos, registros de red). En una arquitectura web típica, el servidor se comunica con la base de datos para leer o escribir información sin exponerla directamente al navegador.</p>
-          </div>
-        </div>
-      </div>
 
-    </div>
+    <!-- CONTENIDO PRINCIPAL -->
 
-  
-    <figure class="text-center my-5">
-      <img src="img/cliente.jpg" class="img-fluid rounded shadow-sm" alt="Representación visual del modelo cliente-servidor" width="600">
-      <figcaption class="form-text mt-2">Representación visual del modelo cliente-servidor</figcaption>
-    </figure>
-  </main>
+    <main class="container py-4">
 
-  <footer class="mt-auto py-3 text-center bg-body-tertiary">
-    adios
-  </footer>
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="componentes-intro mb-5">
+
+            <h2>
+                Elementos principales
+            </h2>
+
+            <p>
+                La arquitectura cliente-servidor está formada por diferentes
+                componentes que trabajan en conjunto para proporcionar
+                servicios e intercambiar información. Cada uno cumple una
+                función específica dentro del proceso de comunicación.
+            </p>
+
+        </section>
+
+
+        <!-- TARJETAS DE COMPONENTES -->
+
+        <section class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mb-5">
+
+
+            <!-- CLIENTE -->
+
+            <div class="col">
+
+                <article class="card tarjeta-componente h-100 shadow-sm">
+
+                    <img src="../IMG/monitor.png"
+                        class="imagen-componente"
+                        alt="Representación de un cliente">
+
+                    <div class="card-body">
+
+                        <h2 class="card-title">
+                            Cliente
+                        </h2>
+
+                        <p class="card-text">
+                            Es el dispositivo o programa desde donde se origina
+                            una solicitud de un recurso o servicio en la red,
+                            como una laptop, un smartphone o una aplicación.
+                            Envía peticiones y espera respuestas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- NAVEGADOR -->
+
+            <div class="col">
+
+                <article class="card tarjeta-componente h-100 shadow-sm">
+
+                    <img src="../IMG/web.png"
+                        class="imagen-componente"
+                        alt="Representación de un navegador web">
+
+                    <div class="card-body">
+
+                        <h2 class="card-title">
+                            Navegador
+                        </h2>
+
+                        <p class="card-text">
+                            Es el programa cliente especializado en la web.
+                            Permite acceder a sitios, enviar solicitudes
+                            mediante HTTP o HTTPS, descargar recursos y
+                            mostrar su contenido en pantalla.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- SERVIDOR -->
+
+            <div class="col">
+
+                <article class="card tarjeta-componente h-100 shadow-sm">
+
+                    <img src="../IMG/servidor.png"
+                        class="imagen-componente"
+                        alt="Representación de un servidor">
+
+                    <div class="card-body">
+
+                        <h2 class="card-title">
+                            Servidor
+                        </h2>
+
+                        <p class="card-text">
+                            Es un equipo o programa que recibe solicitudes,
+                            procesa la información y devuelve una respuesta
+                            al cliente. Puede proporcionar páginas web,
+                            archivos y diferentes servicios.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- BASE DE DATOS -->
+
+            <div class="col">
+
+                <article class="card tarjeta-componente h-100 shadow-sm">
+
+                    <img src="../IMG/datos.png"
+                        class="imagen-componente"
+                        alt="Representación de una base de datos">
+
+                    <div class="card-body">
+
+                        <h2 class="card-title">
+                            Base de datos
+                        </h2>
+
+                        <p class="card-text">
+                            Es un sistema organizado donde se almacena,
+                            consulta y actualiza información, como usuarios,
+                            publicaciones o registros. El servidor puede
+                            comunicarse con ella para obtener o guardar datos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- IMAGEN DEL MODELO -->
+
+        <section class="modelo-visual text-center mb-5">
+
+            <h2 class="titulo-seccion">
+                ¿Cómo se relacionan estos componentes?
+            </h2>
+
+            <p class="mb-4">
+                Todos estos elementos trabajan en conjunto para permitir
+                que las solicitudes del cliente sean procesadas y respondidas
+                por el servidor.
+            </p>
+
+            <figure>
+
+                <img src="../IMG/cliente.jpg"
+                    class="img-fluid rounded shadow-sm imagen-modelo"
+                    alt="Representación visual del modelo cliente-servidor">
+
+                <figcaption class="text-muted mt-3">
+                    Representación visual de la arquitectura cliente-servidor.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+        <!-- IMPORTANCIA -->
+
+        <section class="importancia-componentes mb-5">
+
+            <h2>
+                Importancia de sus componentes
+            </h2>
+
+            <p>
+                La colaboración entre el cliente, el navegador, el servidor
+                y la base de datos permite que los servicios digitales
+                funcionen correctamente. Cada componente participa en
+                diferentes etapas del intercambio de información,
+                haciendo posible acceder a páginas web y utilizar
+                aplicaciones a través de Internet.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="text-center py-4">
+
+        <p class="mb-0">
+            Fundamentos de Redes | Arquitectura cliente-servidor
+        </p>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
