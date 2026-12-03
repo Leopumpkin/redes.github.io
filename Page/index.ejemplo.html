@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso a una página web</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #071e35, #0d5273);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #031321;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+
+        header h1 {
+            color: #4dd0e1;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #d8f6ff;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .introduccion {
+            background: rgba(255,255,255,0.12);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .introduccion h2 {
+            color: #80deea;
+            margin-bottom: 12px;
+        }
+
+        .proceso {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            align-items: center;
+        }
+
+        .tarjeta {
+            background: white;
+            color: #123;
+            padding: 25px;
+            min-height: 240px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-8px);
+        }
+
+        .icono {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .tarjeta h3 {
+            color: #087f8c;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            line-height: 1.6;
+        }
+
+        .flecha {
+            font-size: 45px;
+            color: #4dd0e1;
+            text-align: center;
+        }
+
+        .pasos {
+            margin-top: 40px;
+            background: rgba(255,255,255,0.12);
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .pasos h2 {
+            text-align: center;
+            color: #80deea;
+            margin-bottom: 20px;
+        }
+
+        .pasos ol {
+            max-width: 750px;
+            margin: auto;
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        .nota {
+            margin-top: 25px;
+            background: #004d61;
+            padding: 18px;
+            border-left: 5px solid #4dd0e1;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            background: #031321;
+            color: #bdeef5;
+        }
+
+        @media (max-width: 800px) {
+            .proceso {
+                grid-template-columns: 1fr;
+            }
+
+            .flecha {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>¿Cómo se accede a una página web?</h1>
+        <p>Proceso de comunicación entre el navegador y el servidor</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="introduccion">
+            <h2>Acceso a una página web</h2>
+            <p>
+                Cuando escribimos una dirección web en el navegador, comienza un proceso
+                de solicitud y respuesta entre nuestro dispositivo y un servidor.
+            </p>
+        </section>
+
+        <section class="proceso">
+
+            <article class="tarjeta">
+                <div class="icono">💻</div>
+                <h3>1. Navegador</h3>
+                <p>
+                    El usuario escribe una dirección, por ejemplo:
+                    <strong>www.ejemplo.com</strong>, en la barra del navegador.
+                </p>
+            </article>
+
+            <div class="flecha">➡️</div>
+
+            <article class="tarjeta">
+                <div class="icono">📡</div>
+                <h3>2. Solicitud</h3>
+                <p>
+                    El navegador envía una solicitud al servidor utilizando los
+                    protocolos HTTP o HTTPS.
+                </p>
+            </article>
+
+            <div class="flecha">➡️</div>
+
+            <article class="tarjeta">
+                <div class="icono">🖥️</div>
+                <h3>3. Servidor web</h3>
+                <p>
+                    El servidor recibe la solicitud, busca los archivos de la página
+                    y prepara una respuesta.
+                </p>
+            </article>
+
+            <div class="flecha">⬅️</div>
+
+            <article class="tarjeta">
+                <div class="icono">📄</div>
+                <h3>4. Respuesta</h3>
+                <p>
+                    El servidor envía los archivos HTML, CSS, JavaScript e imágenes
+                    al navegador.
+                </p>
+            </article>
+
+            <div class="flecha">⬅️</div>
+
+            <article class="tarjeta">
+                <div class="icono">🌐</div>
+                <h3>5. Página visible</h3>
+                <p>
+                    Finalmente, el navegador interpreta los archivos y muestra la
+                    página web al usuario.
+                </p>
+            </article>
+
+        </section>
+
+        <section class="pasos">
+            <h2>Resumen del proceso</h2>
+
+            <ol>
+                <li>El usuario escribe una dirección web.</li>
+                <li>El navegador localiza el servidor.</li>
+                <li>Se envía una solicitud mediante HTTP o HTTPS.</li>
+                <li>El servidor procesa la solicitud.</li>
+                <li>El servidor envía los archivos de la página.</li>
+                <li>El navegador muestra el contenido en pantalla.</li>
+            </ol>
+
+            <div class="nota">
+                <strong>Importante:</strong> HTTPS es una versión segura de HTTP,
+                ya que cifra la información que viaja entre el navegador y el servidor.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proceso de acceso a una página web | Desarrollo Web</p>
+    </footer>
+
+</body>
+</html>
